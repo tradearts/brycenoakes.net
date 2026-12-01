@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=positioning-3">
+  <link rel="stylesheet" href="/styles.css?v=portfolio-20261201">
   <script src="/script.js?v=positioning-3" defer></script>
   <script type="application/ld+json">
     {
@@ -46,7 +46,7 @@
     }
   </script>
 </head>
-<body>
+<body class="portfolio-home">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -70,111 +70,67 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-copy reveal">
+    <section class="hero portfolio-intro" id="top">
+      <div class="hero-copy">
         <p class="eyebrow">Bryce Noakes · Northern Rivers, Australia</p>
-        <h1>
-          I lead <span class="signal-word">ambitious physical projects</span> where
-          <span class="signal-word">creative intent</span> meets
-          <span class="signal-word">practical delivery</span>.
-        </h1>
-        <p class="hero-intro">
-          Public art, cultural projects and screen manufacturing, led from brief and
-          design development through scope, budgets, teams, production and handover.
-        </p>
-        <div class="link-row">
-          <a class="button button-dark" href="#work">Selected projects</a>
-          <a class="button" href="/cv/">CV &amp; work packs</a>
-          <a class="quiet-link" href="https://au.linkedin.com/in/bryce-noakes-381408269" target="_blank" rel="noopener">LinkedIn ↗</a>
-        </div>
-      </div>
-
-      <div class="hero-meta reveal">
-        <div><span>Current</span><strong>Founder &amp; Design-to-Fabrication Lead, Trade Arts</strong></div>
-        <div><span>Public</span><strong>Public art · Cultural projects · Artist coordination</strong></div>
-        <div><span>Screen</span><strong>Manufacturing · Art departments · Workshop delivery</strong></div>
+        <h1>I lead <span class="signal-word">public art projects</span> and build for <span class="signal-word">film and television</span>.</h1>
+        <p class="hero-intro">I founded Trade Arts in Mullumbimby. I work with artists and art departments, taking an idea from the drawing board into the workshop and onto set or site.</p>
       </div>
     </section>
 
-    <figure class="studio-hero reveal">
-      <img src="/images/studio/workshop-active.jpg"
-           srcset="/images/studio/workshop-active-1400.jpg 1400w, /images/studio/workshop-active.jpg 2738w"
-           sizes="(max-width: 720px) 100vw, min(100vw, 106rem)"
-           width="2738" height="1825"
-           alt="Workshop production in motion at Trade Arts, with 3D printers, tools and fabrication benches">
-      <figcaption>
-        <span>Workshop in motion · Mullumbimby, NSW</span>
-        <span>Design · Fabrication · Delivery</span>
-      </figcaption>
-    </figure>
-
-    <section class="pathway-section" aria-labelledby="pathway-title">
-      <div class="pathway-intro reveal">
-        <p class="eyebrow">Professional pathways</p>
-        <h2 id="pathway-title">One delivery discipline, applied in two directions.</h2>
-      </div>
-      <div class="pathway-grid">
-        <article class="pathway-card reveal">
-          <p class="work-type">01 · Public art &amp; cultural projects</p>
-          <h3>Artist intent through coordinated delivery.</h3>
-          <p>Artist-facing project leadership across briefs, procurement, scope, budgets, consultants, staged approvals, documentation and public-facing constraints.</p>
-          <a class="arrow-link" href="/work/revitalise/">View public-art evidence ↗</a>
-        </article>
-        <article class="pathway-card reveal">
-          <p class="work-type">02 · Screen manufacturing &amp; art departments</p>
-          <h3>Art-department intent through the workshop.</h3>
-          <p>Technical translation, estimating, specialist teams, props, replicas, scenic builds, finishing, logistics and practical handover under production conditions.</p>
-          <a class="arrow-link" href="/cv/#screen-pack">Private portfolio information ↗</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="section work-section" id="work">
-      <header class="section-head reveal">
-        <h2>Selected projects</h2>
-        <p>Project evidence across public art, screen manufacturing, commercial fabrication and community cultural work.</p>
+    <section class="section portfolio-work" id="work" aria-labelledby="selected-title">
+      <header class="portfolio-work-head">
+        <h2 id="selected-title">Selected work</h2>
+        <a class="quiet-link" href="/cv/">CV &amp; work packs ↗</a>
       </header>
-
       <div class="work-grid">
-        <article class="work-card reveal">
-          <figure class="work-card-image">
-            <img src="/images/projects/revitalise/card.jpg" width="1067" height="801" loading="lazy"
-                 alt="Terracotta-red reVITALise forms running overhead through the Park Avenue walkway">
-          </figure>
-          <p class="work-type">Public art development · 2026</p>
-          <h3><a href="/work/revitalise/">reVITALise</a></h3>
-          <p class="work-note">A council-procured Stage 1 commission translating artist Belem Lett’s intent into a coordinated, reviewable package for a complex public site.</p>
-          <p class="work-evidence">Artist · Council · Design team · Consultants</p>
-          <span class="arrow-link" aria-hidden="true">View project ↗</span>
+        <article class="work-card">
+          <div class="project-heading">
+            <p class="work-type">Public art · Design development</p>
+            <h3><a href="/work/revitalise/">reVITALise</a></h3>
+          </div>
+          <figure class="work-card-image"><img src="/images/projects/revitalise/card.jpg" width="1067" height="801" fetchpriority="high" alt="Design render of Belem Lett’s red sculptural forms overhead in the Park Avenue walkway"></figure>
+          <p class="work-note">I led the Stage 1 design package for Belem Lett’s proposed overhead artwork in Coffs Harbour. The image is a render; the work remains unbuilt.</p>
+          <span class="arrow-link" aria-hidden="true">Read the case study →</span>
         </article>
 
-        <article class="work-card reveal">
-          <figure class="work-card-image flybuys-card-image">
-            <img src="/images/projects/flybuys/campaign-still.jpg" width="2200" height="1092" loading="lazy"
-                 alt="The completed Flybuys robot appearing beside the campaign performer in the final television commercial">
-          </figure>
-          <p class="work-type">Commercial fabrication · 2024</p>
-          <h3><a href="/work/flybuys-robot/">Flybuys robot</a></h3>
-          <p class="work-note">Taking an eccentric character from 3D concept to a working, screen-ready physical prop.</p>
-          <p class="work-evidence">Design development · Working physical prop</p>
-          <span class="arrow-link" aria-hidden="true">View project ↗</span>
+        <article class="work-card">
+          <div class="project-heading">
+            <p class="work-type">Film · Scenic fabrication</p>
+            <h3><a href="/work/the-mosquito-bowl/">The Mosquito Bowl</a></h3>
+          </div>
+          <figure class="work-card-image paint-pair"><img src="/images/projects/selected-work/iron-mike-grey-under-shelter-900.webp" srcset="/images/projects/selected-work/iron-mike-grey-under-shelter-320.webp 320w, /images/projects/selected-work/iron-mike-grey-under-shelter-640.webp 640w, /images/projects/selected-work/iron-mike-grey-under-shelter-900.webp 900w" sizes="(max-width: 720px) 45vw, (max-width: 1700px) 23vw, 400px" width="900" height="1600" loading="lazy" alt="Iron Mike in grey under the blue workshop shelter"><img src="/images/projects/selected-work/iron-mike-bronze-under-shelter-960.webp" srcset="/images/projects/selected-work/iron-mike-bronze-under-shelter-320.webp 320w, /images/projects/selected-work/iron-mike-bronze-under-shelter-640.webp 640w, /images/projects/selected-work/iron-mike-bronze-under-shelter-960.webp 960w" sizes="(max-width: 720px) 45vw, (max-width: 1700px) 23vw, 400px" width="960" height="1280" loading="lazy" alt="The same raised-hand figure after its bronze paint finish"></figure>
+          <p class="work-note">Iron Mike started as printed sections on our bench. We assembled the full-scale figure, painted it to read as bronze and made the plinth and two scenic cannons.</p>
+          <span class="arrow-link" aria-hidden="true">Read the workshop story →</span>
         </article>
 
-        <article class="work-card reveal">
-          <figure class="work-card-image screen-pack-image">
-            <img src="/images/studio/workshop-active.jpg"
-                 srcset="/images/studio/workshop-active-1400.jpg 1400w, /images/studio/workshop-active.jpg 2738w"
-                 sizes="(max-width: 720px) 100vw, 32vw"
-                 width="2738" height="1825" loading="lazy"
-                 alt="Workshop production in motion at Trade Arts, with 3D printers, tools and fabrication benches">
-          </figure>
-          <p class="work-type">Private application portfolio · 2026</p>
-          <h3><a href="/cv/#screen-pack">Screen manufacturing</a></h3>
-          <p class="work-note">A confidential 16-page portfolio of hero props, precision replicas, scenic builds, sculptural fabrication and workshop leadership.</p>
-          <p class="work-evidence">For supervising art directors &amp; production teams</p>
-          <span class="arrow-link" aria-hidden="true">Portfolio information ↗</span>
+        <article class="work-card">
+          <div class="project-heading">
+            <p class="work-type">Film · Props and set dressing</p>
+            <h3><a href="https://www.tradearts.work/work/anaconda-1/">Anaconda</a></h3>
+          </div>
+          <figure class="work-card-image"><img src="/images/projects/selected-work/anaconda-canopy-cart-960.webp" srcset="/images/projects/selected-work/anaconda-canopy-cart-640.webp 640w, /images/projects/selected-work/anaconda-canopy-cart-960.webp 960w" sizes="(max-width: 720px) 92vw, (max-width: 1700px) 46vw, 780px" width="960" height="720" loading="lazy" alt="Finished metal market cart with a curved clear canopy and bicycle wheels"></figure>
+          <p class="work-note">Our workshop built the glazed poster cases for the Sony backlot and two market carts, including this one with its curved acrylic canopy.</p>
+          <span class="arrow-link" aria-hidden="true">View at Trade Arts ↗</span>
+        </article>
+
+        <article class="work-card">
+          <div class="project-heading">
+            <p class="work-type">Music · Campaign prop</p>
+            <h3><a href="https://www.tradearts.work/commercial-project/superfun-console/">Superfun Console</a></h3>
+          </div>
+          <figure class="work-card-image"><img src="/images/projects/selected-work/finished-console-workshop-1600.webp" srcset="/images/projects/selected-work/finished-console-workshop-640.webp 640w, /images/projects/selected-work/finished-console-workshop-1600.webp 1600w" sizes="(max-width: 720px) 92vw, (max-width: 1700px) 46vw, 780px" width="1600" height="1141" loading="lazy" alt="Blue Superfun Console and its two green controllers on the workshop bench"></figure>
+          <p class="work-note">A console for The Avalanches, made with Henry King Creative. Its custom controllers use joysticks salvaged from old Xbox controllers.</p>
+          <span class="arrow-link" aria-hidden="true">View at Trade Arts ↗</span>
         </article>
       </div>
+
+      <div class="further-work"><h2>More work</h2></div>
+      <article class="practice-evidence">
+        <div><p class="work-type">Television commercial · 2024</p><h3>Flybuys robot</h3></div>
+        <p>A working character prop. I coordinated the build, from its 3D proportions to lighting and final assembly.</p>
+        <a class="arrow-link" href="/work/flybuys-robot/">View the robot →</a>
+      </article>
 
       <article class="community-evidence reveal" aria-labelledby="four-floods-title">
         <div>
@@ -207,7 +163,7 @@
       <div class="profile-layout">
         <div class="profile-title reveal">
           <p class="eyebrow">Profile</p>
-          <h2>I work where creative intent meets practical delivery.</h2>
+          <h2>From the studio to the workshop.</h2>
         </div>
         <div class="profile-copy reveal">
           <p class="profile-lead">
@@ -217,7 +173,7 @@
           <p>
             Since founding Trade Arts in 2024, I have led projects from briefing and
             design development through estimating, procurement, production and handover.
-            I’m most useful when a strong idea needs structure, judgement and forward motion.
+            I stay involved when the drawings leave the studio and the build moves to the workshop.
           </p>
           <p>
             I coordinate the people a project actually needs — artists, designers, CAD
@@ -250,16 +206,17 @@
         </article>
       </div>
 
-      <article class="capacity-panel reveal">
-        <div>
-          <p class="eyebrow">Workshop &amp; mobile production</p>
-          <h3>A deployable build system, not just a design service.</h3>
-        </div>
-        <div class="capacity-copy">
-          <p>Production resources available through Trade Arts include approximately 10 professional FDM printers, five resin printers, CNC, compressors, spray booths, scenic equipment and comprehensive workshop tools.</p>
-          <p>Mobile logistics include a BYD 4WD ute with a 2.5-tonne towing rating and a large box trailer. Equipment and transport are subject to project scope, location and commercial arrangement.</p>
-        </div>
-      </article>
+    <figure class="profile-workshop">
+      <img src="/images/studio/workshop-active.jpg"
+           srcset="/images/studio/workshop-active-1400.jpg 1400w, /images/studio/workshop-active.jpg 2738w"
+           sizes="(max-width: 720px) 100vw, min(100vw, 106rem)"
+           loading="lazy" width="2738" height="1825"
+           alt="Workshop production in motion at Trade Arts, with 3D printers, tools and fabrication benches">
+      <figcaption>
+        <span>Workshop in motion · Mullumbimby, NSW</span>
+        <span>Design · Fabrication · Delivery</span>
+      </figcaption>
+    </figure>
     </section>
 
     <section class="section experience-section" id="experience">
@@ -332,7 +289,7 @@
           <p class="contact-note">Based in Northern NSW. Open to public-art and cultural-project roles, practical flexible-hybrid work and project-based screen manufacturing.</p>
         </div>
         <div class="contact-links">
-          <a id="email-link" href="#">Email Bryce ↗</a>
+          <a id="email-link" href="https://au.linkedin.com/in/bryce-noakes-381408269">Contact Bryce ↗</a>
           <a href="https://au.linkedin.com/in/bryce-noakes-381408269" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a href="https://www.tradearts.work" target="_blank" rel="noopener">Trade Arts ↗</a>
         </div>

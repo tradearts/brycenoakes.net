@@ -5,7 +5,7 @@ Personal website for Bryce Noakes.
 ## Current build
 
 Version four is a concise job-positioned portfolio with a white, all-sans
-visual system, restrained orange accents, three image-led project pages,
+visual system, restrained orange accents, four personal case studies, four featured project cards,
 completed community-exhibition evidence and a neutral public CV. Case studies
 surface the brief, responsibilities, constraints and outcome so the work can be
 scanned as project-delivery evidence as well as visual work. Its layout is

@@ -90,3 +90,20 @@ Public attribution:
 
 `images/og-bryce-noakes.jpg` is a composite made from the final local reVITALise,
 workshop and Chrome OSB website assets.
+
+## December 2026 selected work
+
+The WebPs in `images/projects/selected-work/` are existing Trade Arts workshop
+photographs, copied from the studio site's optimised exports at the same widths.
+Archive paths in `tradearts/tradearts.github.io`:
+
+- `assets/mosquito-bowl/`: Iron Mike in grey and bronze beneath the same shelter,
+  printed sections, completed scenic pair in the yard, and Bryce Noakes’s wheel
+  detail (original _MG_6644). The bronze is a paint finish, not a bronze casting.
+- `assets/approved/2026-12/anaconda-canopy-cart-*.webp`: the completed workshop
+  cart, not a production still.
+- `assets/superfun-console/finished-console-workshop-*.webp`: the console and both
+  controllers before campaign cartridge artwork, made with Henry King Creative.
+
+Film stills, feature excerpts, third-party campaign photographs and native model
+files were not imported for this update. The linked studio pages retain their credits.
