@@ -1,0 +1,38 @@
+/* The hiring route uses the portfolio's existing type, colour and button styles. */
+.career-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.1rem; margin-top: 1.15rem; }
+.career-actions .button { min-height: 44px; gap: .65rem; }
+.career-actions .button span { border-left: 1px solid #666; padding-left: .65rem; color: #eee; font-weight: 400; }
+.career-actions .quiet-link { min-height: 44px; }
+.selection-note { color: var(--muted); font-size: .78rem; }
+.career-main { max-width: 88rem; }
+.career-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(9rem, 15rem); gap: clamp(2rem, 7vw, 8rem); align-items: center; padding-block: clamp(2.5rem, 5vw, 5rem); }
+.career-intro h1 { margin: .6rem 0 1rem; font-size: clamp(2.6rem, 6.3vw, 6rem); font-weight: 500; line-height: 1; letter-spacing: -.06em; }
+.career-intro div > p:not(.eyebrow) { max-width: 47ch; font-size: clamp(1rem, 1.6vw, 1.3rem); line-height: 1.48; }
+.career-intro figure { margin: 0; }
+.career-intro img { border-radius: .7rem; aspect-ratio: 4/5; object-fit: cover; object-position: center 36%; }
+.career-evidence, .career-private { display: grid; grid-template-columns: minmax(11rem, .65fr) minmax(0, 1.35fr); gap: clamp(2rem, 6vw, 7rem); padding-block: clamp(2rem, 4vw, 4.5rem); border-top: 1px solid var(--line); }
+.career-evidence h2, .career-private h2 { margin: 0; font-size: clamp(1.4rem, 2.4vw, 2.25rem); font-weight: 500; line-height: 1.12; letter-spacing: -.04em; }
+.career-private h2 { margin-top: .6rem; }
+.career-evidence h3 { margin: .5rem 0 .6rem; max-width: 32ch; font-size: clamp(1.15rem, 2vw, 1.65rem); font-weight: 500; line-height: 1.2; letter-spacing: -.025em; }
+.career-evidence article + article { border-top: 1px solid var(--line); margin-top: 1.4rem; padding-top: 1.4rem; }
+.career-evidence article > p:not(.work-type), .career-private div > p:not(.work-type) { max-width: 54ch; color: var(--muted); }
+.career-evidence .arrow-link { min-height: 44px; }
+@media (max-width: 720px) {
+  .intro-credentials .career-actions { gap: .25rem .8rem; }
+  .intro-credentials .career-actions .button { padding-inline: .85rem; }
+  .portfolio-work-head .selection-note { font-size: .72rem; }
+  .career-intro { grid-template-columns: minmax(0,1fr); }
+  .career-intro figure { display: none; }
+  .career-evidence, .career-private { grid-template-columns: minmax(0, 1fr); gap: 1.35rem; }
+}
+@media (scripting: none) and (max-width: 720px) {
+  .career-page .site-header { position: static; display: block; }
+  .career-page .menu-toggle { display: none; }
+  .career-page .site-nav { position: static; display: flex; flex-flow: row wrap; height: auto; gap: .4rem 1rem; padding: .75rem 0 0; visibility: visible; opacity: 1; transform: none; }
+  .career-page .site-nav a { font-size: .85rem; }
+}
+@media (max-width: 365px) {
+  .intro-credentials .button { min-width: 0; gap: .45rem; }
+  .intro-credentials .button span { padding-left: .45rem; }
+  .selection-note { max-width: 15ch; text-align: right; }
+}
