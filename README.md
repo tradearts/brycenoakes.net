@@ -1,38 +1,25 @@
 # brycenoakes.net
 
-Personal website for Bryce Noakes.
+Bryce Noakes’s personal portfolio. Static HTML, CSS and JavaScript on GitHub Pages.
+The Trade Arts website has a separate repository and publishing workflow.
 
-## Current build
+## Preview
 
-Version four is a concise job-positioned portfolio with a white, all-sans
-visual system, restrained orange accents, four personal case studies, four featured project cards,
-completed community-exhibition evidence and a neutral public CV. Case studies
-surface the brief, responsibilities, constraints and outcome so the work can be
-scanned as project-delivery evidence as well as visual work. Its layout is
-informed by the clarity and spacing of the supplied Jordan Hughes reference
-while retaining an original Trade Arts-adjacent identity.
+Run `python3 -m http.server 8088 --bind 127.0.0.1` from this directory and open
+[the homepage](http://127.0.0.1:8088/). No package installation or build is needed.
 
-## Local preview
+## Content
 
-From this folder:
+- `index.html` contains the five-image cover selection, nine project cards, profile, experience and contact details. Seven stories are local. Anaconda and Spaceship point to Trade Arts.
+- `work/*/index.html` contains the case studies. Keep the legacy studio-practice redirect, sitemap and links between stories in sync.
+- `cv/index.html` links to the printable `cv.html` and the public one-page `bryce-noakes-cv.pdf`. Requests for the separate screen portfolio go to Bryce by email.
+- `styles.css` serves every portfolio page. The printable CV uses its own inline styles. The previous `career.css` is retained for cached pages.
+- `script.js` handles the mobile menu, manual gallery, project filters and photo enlargement. The first feature, navigation, project cards, photographs and direct links work without scripts.
+- `fonts/` contains the Latin variable Inter webfont (Fontsource) and SIL Open Font License. See [image sources](IMAGE-SOURCES.md) for photographs and credits.
 
-```sh
-python3 -m http.server 8088
-```
+## Checks
 
-Then open:
-
-`http://127.0.0.1:8088`
-
-## Structure
-
-- `index.html` - page content and semantic structure
-- `work/` - project case studies
-- `cv.html` - source for the public CV
-- `bryce-noakes-cv.pdf` - downloadable public CV
-- `styles.css` - responsive visual system
-- `script.js` - menu, contact link and progressive reveal behaviour
-- `robots.txt` and `sitemap.xml` - search-engine discovery
-- `images/portfolio/` - optimised local portfolio imagery
-- `images/v2/` - curated project and studio imagery
-- `IMAGE-SOURCES.md` - source and attribution record
+Before a release, verify the active revision and compare the public site with the intended base.
+Check the homepage, CV and project routes at phone, tablet and desktop widths.
+Verify direct PDF download, email-request destination, mobile navigation, keyboard controls,
+photo enlargement, no-script fallback, linked studio pages, page titles and visible credits.

@@ -1,16 +1,26 @@
 # Image sources
 
-All images are local and sourced from Bryce Noakes / Trade Arts project records.
-No stock, AI-generated or video-frame imagery is used.
+The site serves photographs, design studies and an existing Flybuys campaign
+still locally. No new film footage, production stills or private portfolio files
+are included in the 15 December selection.
 
-## Art direction rules
+## 15 December 2026 selection
 
-- Colour photography carries place, person and finished work.
-- Monochrome is reserved for the close process details in the `detail-strip`, so
-  the mixed source treatment reads as a deliberate register rather than an accident.
-- No image is displayed wider than its source supports at a 2× device pixel ratio.
-  Where a source has a hard ceiling (the reVITALise renders at 1424 px, the portrait
-  at 680 px), the layout caps the display size rather than upscaling.
+The new WebPs are unaltered exports from the Trade Arts website repository.
+These are provenance notes. Release decisions for the two sites are separate.
+
+| Personal site under `images/projects/` | Studio source under `assets/` | Use |
+| --- | --- | --- |
+| `exhibitions/flight-*` and `pose-comparison-*` | `pterodactyl/` | Cover, work grid and sculpture story. Finished piece and pose comparison only. |
+| `exhibitions/bunya-*` | `approved/2026-09/` | Capture, scan, open and whole finish comparisons. The caption does not assign an original or replica to either side. |
+| `superfun/painting-shell-*`, `console-assembly-*`, `controller-detail-*`, `packed-console-*` | `superfun-console/` | Trade Arts workshop work with Henry King Creative for The Avalanches. Dean Podmore’s campaign photography remains on the studio site. |
+| `spaceship/panels.webp` | `webflow/d53fef74b259-68e668a12b7256d93e5a26b8_68b6358b7f60288345a13e9b_IMG_5107.webp` | Original Palomina workshop photograph. The production monitor and 3D model remain at Trade Arts. |
+
+The existing Three Heads installation now leads the art page. The additional
+Post Animalism and Chrome OSB details use `post-animalism-3.jpg` and
+`chrome-osb-2.jpg` from this repository. The reVITALise card now uses the wider
+walkway render. The studio portrait and active workshop photograph remain on
+the homepage. The previous detail strip and alternate crops remain in the archive.
 
 ## Studio photography
 
@@ -24,17 +34,17 @@ workshop set (`_MG_65xx-Enhanced-NR`, 5616 × 3744).
 - `images/studio/bryce-portrait-looking-away.jpg` (1024 × 1535)
   - Source: `Highlights/tradearts25.jpg`
   - Use: profile portrait; black-and-white full-length frame with Bryce looking
-    away, displayed in the existing 4:5 crop at no more than 340 CSS px
+    away, displayed in the 4:5 crop
 - `images/studio/detail-measure.jpg` — `Highlights/tradearts43.jpg` (callipers)
 - `images/studio/detail-fixings.jpg` — `Highlights/tradearts42.jpg` (fasteners)
 - `images/studio/detail-finish.jpg` — `Highlights/tradearts40.jpg` (thread and snips)
   - Use: the numbered precision strip in the Experience section
 
-## Selected-work cards
+## Earlier selected-work cards
 
 - `images/projects/revitalise/card.jpg` — 4:3 crop of the walkway render
 - `images/projects/flybuys/campaign-still.jpg` — final campaign frame, cropped
-  responsively to 4:3 on the homepage
+  responsively on the homepage
 - `images/projects/art/card.jpg` — 4:3 crop of `post-animalism-1.jpg`
 
 ## Coffs Harbour reVITALise
@@ -91,7 +101,7 @@ Public attribution:
 `images/og-bryce-noakes.jpg` is a composite made from the final local reVITALise,
 workshop and Chrome OSB website assets.
 
-## December 2026 selected work
+## 1 December 2026 selected work
 
 The WebPs in `images/projects/selected-work/` are existing Trade Arts workshop
 photographs, copied from the studio site's optimised exports at the same widths.

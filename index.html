@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bryce Noakes — Public Art &amp; Screen Manufacturing Project Leader</title>
-  <meta name="description" content="Bryce Noakes leads ambitious physical projects across public art, cultural projects, screen manufacturing and specialist fabrication.">
+  <title>Bryce Noakes — Public art, film &amp; fabrication</title>
+  <meta name="description" content="I lead public art projects and build for film and television. Selected projects, studio work and experience from Bryce Noakes, founder of Trade Arts in Mullumbimby.">
   <meta name="theme-color" content="#ffffff">
-  <meta property="og:title" content="Bryce Noakes — Public Art &amp; Screen Manufacturing Project Leader">
-  <meta property="og:description" content="Creative intent translated into coordinated physical delivery, from brief and design development through production and handover.">
+  <meta property="og:title" content="Bryce Noakes — Public art, film &amp; fabrication">
+  <meta property="og:description" content="I lead public art projects and build for film and television. Selected projects, studio work and experience from Bryce Noakes, founder of Trade Arts in Mullumbimby.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://brycenoakes.net/">
   <meta property="og:image" content="https://brycenoakes.net/images/og-bryce-noakes.jpg">
@@ -18,12 +18,9 @@
   <link rel="icon" href="/favicon-32x32.png?v=dot-1" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=dot-1">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=portfolio-20261201">
-  <link rel="stylesheet" href="/career.css?v=1">
-  <script src="/script.js?v=positioning-3" defer></script>
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=20261215">
+  <script src="/script.js?v=20261215" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -47,267 +44,188 @@
     }
   </script>
 </head>
-<body class="portfolio-home">
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <a class="wordmark" href="/" aria-label="Bryce Noakes, home">
-      <span>Bryce Noakes</span>
-      <span>Project leader · Design to delivery</span>
-    </a>
-
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-      <span>Menu</span>
-      <span class="menu-icon" aria-hidden="true"></span>
-    </button>
-
-    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-      <a href="#work">Work</a>
-      <a href="#profile">Profile</a>
-      <a href="#experience">Experience</a>
-      <a href="/cv/">CV &amp; work packs</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a href="#top" class="mark" aria-label="Bryce Noakes, home">BN<span></span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu<span></span></button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#profile">Profile</a>
+        <a href="#experience">Experience</a>
+        <a href="/cv/">CV &amp; portfolio</a>
+        <a class="contact-link" href="#contact">Contact <svg class="arrow diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </nav>
+    </div>
   </header>
-
-  <main id="main">
-    <section class="hero portfolio-intro" id="top">
-      <div class="hero-copy">
-        <p class="eyebrow">Bryce Noakes · Northern Rivers, Australia</p>
-        <h1>I lead <span class="signal-word">public art projects</span> and build for <span class="signal-word">film and television</span>.</h1>
-        <div class="intro-credentials">
-          <p class="hero-intro">I run Trade Arts in Mullumbimby. Before leading workshop teams, I worked in film as a draftsperson, prop maker and on-set dresser.</p>
-          <div class="career-actions">
-            <a class="button button-dark" href="/bryce-noakes-cv.pdf" download>Download CV <span>PDF · 1 page</span></a>
-            <a class="quiet-link" href="#experience">Experience ↓</a>
-          </div>
-        </div>
+  <main id="main" class="wrap">
+    <section class="opening" aria-label="Introduction">
+      <div class="intro">
+        <h1>Bryce<br> Noakes<span class="period"></span></h1>
+        <p>I lead public art projects and build for film and television.</p>
+        <p class="place">Founder of <a href="https://www.tradearts.work/">Trade Arts</a> in Mullumbimby,&nbsp;NSW.</p>
+        <a class="download" href="/bryce-noakes-cv.pdf" download>Download CV <svg class="arrow down" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
+      <section class="showcase" aria-label="Featured projects" aria-roledescription="carousel">
+        <div class="slides" aria-live="polite" aria-atomic="true">
+          <a class="slide" href="/work/pterodactyl/">
+            <div class="feature flight-photo"><img src="/images/projects/exhibitions/flight-1200.webp" srcset="/images/projects/exhibitions/flight-480.webp 480w, /images/projects/exhibitions/flight-800.webp 800w, /images/projects/exhibitions/flight-1200.webp 1200w" sizes="(max-width: 740px) 91vw, min(53vw, 820px)" width="1200" height="750" fetchpriority="high" alt="Painted pterodactyl banking towards the viewer, its wings spread against black"></div>
+            <div class="caption"><strong>Pterodactyl <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></strong><span>Exhibition sculpture</span></div>
+          </a>
+          <a class="slide" href="/work/flybuys-robot/" hidden>
+            <div class="feature fly-photo"><img src="/images/projects/flybuys/campaign-still.jpg" width="2200" height="1092" loading="lazy" alt="The Flybuys robot and a woman waiting side by side in the television commercial"></div>
+            <div class="caption"><strong>Flybuys robot <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></strong><span>Television commercial</span></div>
+          </a>
+          <a class="slide" href="/work/revitalise/" hidden>
+            <div class="feature red-photo"><img src="/images/projects/revitalise/walkway.jpg" width="1424" height="800" loading="lazy" alt="Design render of Belem Lett’s red forms looping overhead in the Park Avenue walkway"></div>
+            <div class="caption"><strong>reVITALise <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></strong><span>Stage 1 render</span></div>
+          </a>
+          <a class="slide" href="/work/superfun-console/" hidden>
+            <div class="feature control-photo"><img src="/images/projects/superfun/controller-detail-1180.webp" srcset="/images/projects/superfun/controller-detail-640.webp 640w, /images/projects/superfun/controller-detail-1180.webp 1180w" sizes="(max-width: 740px) 91vw, min(53vw, 820px)" width="1180" height="814" loading="lazy" alt="Green controller with a blue joystick and red buttons"></div>
+            <div class="caption"><strong>Superfun Console <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></strong><span>Controller detail</span></div>
+          </a>
+          <a class="slide" href="/work/art-and-objects/" hidden>
+            <div class="feature three-photo"><img src="/images/3-heads-1.jpg" width="1280" height="914" loading="lazy" alt="Three hanging black and white prints in the gallery window"></div>
+            <div class="caption"><strong>Art &amp; objects <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></strong><span>Three Heads</span></div>
+          </a>
+        </div>
+        <div class="controls" hidden>
+          <span class="count" aria-hidden="true"><b>01</b> / 05</span>
+          <button type="button" aria-label="Previous project"><svg class="arrow left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button type="button" aria-label="Next project"><svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </section>
     </section>
 
-    <section class="section portfolio-work" id="work" aria-labelledby="selected-title">
-      <header class="portfolio-work-head">
+    <section id="work" class="block" aria-labelledby="selected-title">
+      <header class="section-line">
         <h2 id="selected-title">Selected work</h2>
-        <span class="selection-note">Individual roles &amp; studio builds</span>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button aria-pressed="true" data-filter="All">All</button>
+          <button aria-pressed="false" data-filter="Screen">Screen</button>
+          <button aria-pressed="false" data-filter="Exhibitions">Exhibitions</button>
+          <button aria-pressed="false" data-filter="Art">Art</button>
+        </div>
+        <p class="sr" id="result" role="status"></p>
       </header>
-      <div class="work-grid">
-        <article class="work-card">
-          <div class="project-heading">
-            <p class="work-type">Public art · Design development</p>
-            <h3><a href="/work/revitalise/">reVITALise</a></h3>
-          </div>
-          <figure class="work-card-image"><img src="/images/projects/revitalise/card.jpg" width="1067" height="801" fetchpriority="high" alt="Design render of Belem Lett’s red sculptural forms overhead in the Park Avenue walkway"></figure>
-          <p class="work-note">I coordinated artist Belem Lett, the City and consultants on the Stage 1 design package for this walkway. Shown as a render; construction was deferred.</p>
-          <span class="arrow-link" aria-hidden="true">Read the case study →</span>
+      <div class="grid">
+        <article class="project" data-group="Screen">
+          <a href="/work/flybuys-robot/" aria-labelledby="title-flybuys-robot">
+            <div class="photo fly-photo"><img src="/images/projects/flybuys/campaign-still.jpg" width="2200" height="1092" loading="lazy" alt="The Flybuys robot and a woman waiting side by side in the television commercial"></div>
+            <h3 id="title-flybuys-robot">Flybuys robot <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+          </a>
+          <p class="category">Commercial</p>
+          <p>I led the build of a working robot for television, combining repurposed appliances with 3D-printed parts.</p>
         </article>
-
-        <article class="work-card">
-          <div class="project-heading">
-            <p class="work-type">Film · Scenic fabrication</p>
-            <h3><a href="/work/the-mosquito-bowl/">The Mosquito Bowl</a></h3>
-          </div>
-          <figure class="work-card-image paint-pair"><img src="/images/projects/selected-work/iron-mike-grey-under-shelter-900.webp" srcset="/images/projects/selected-work/iron-mike-grey-under-shelter-320.webp 320w, /images/projects/selected-work/iron-mike-grey-under-shelter-640.webp 640w, /images/projects/selected-work/iron-mike-grey-under-shelter-900.webp 900w" sizes="(max-width: 720px) 45vw, (max-width: 1700px) 23vw, 400px" width="900" height="1600" loading="lazy" alt="Iron Mike in grey under the blue workshop shelter"><img src="/images/projects/selected-work/iron-mike-bronze-under-shelter-960.webp" srcset="/images/projects/selected-work/iron-mike-bronze-under-shelter-320.webp 320w, /images/projects/selected-work/iron-mike-bronze-under-shelter-640.webp 640w, /images/projects/selected-work/iron-mike-bronze-under-shelter-960.webp 960w" sizes="(max-width: 720px) 45vw, (max-width: 1700px) 23vw, 400px" width="960" height="1280" loading="lazy" alt="The same raised-hand figure after its bronze paint finish"></figure>
-          <p class="work-note">Iron Mike started as printed sections on our bench. We assembled the full-scale figure, painted it to read as bronze and made the plinth and two scenic cannons.</p>
-          <span class="arrow-link" aria-hidden="true">Read the workshop story →</span>
+        <article class="project" data-group="Art">
+          <a href="/work/revitalise/" aria-labelledby="title-revitalise">
+            <div class="photo red-photo"><img src="/images/projects/revitalise/walkway.jpg" width="1424" height="800" loading="lazy" alt="Design render of Belem Lett’s red forms looping overhead in the Park Avenue walkway"></div>
+            <h3 id="title-revitalise">reVITALise <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+          </a>
+          <p class="category">Public art · Design render</p>
+          <p>I led Stage 1 design development for Belem Lett’s proposed artwork in Coffs Harbour. The City deferred construction.</p>
         </article>
-
-        <article class="work-card">
-          <div class="project-heading">
-            <p class="work-type">Film · Props and set dressing</p>
-            <h3><a href="https://www.tradearts.work/work/anaconda-1/">Anaconda</a></h3>
-          </div>
-          <figure class="work-card-image"><img src="/images/projects/selected-work/anaconda-canopy-cart-960.webp" srcset="/images/projects/selected-work/anaconda-canopy-cart-640.webp 640w, /images/projects/selected-work/anaconda-canopy-cart-960.webp 960w" sizes="(max-width: 720px) 92vw, (max-width: 1700px) 46vw, 780px" width="960" height="720" loading="lazy" alt="Finished metal market cart with a curved clear canopy and bicycle wheels"></figure>
-          <p class="work-note">At Trade Arts, our team built the glazed poster cases for the Sony backlot and two market carts, including this one with its curved acrylic canopy.</p>
-          <span class="arrow-link" aria-hidden="true">View at Trade Arts ↗</span>
+        <article class="project" data-group="Screen">
+          <a href="/work/the-mosquito-bowl/" aria-labelledby="title-the-mosquito-bowl">
+            <div class="photo pair-photo"><div class="pair"><img src="/images/projects/selected-work/iron-mike-grey-under-shelter-900.webp" srcset="/images/projects/selected-work/iron-mike-grey-under-shelter-320.webp 320w, /images/projects/selected-work/iron-mike-grey-under-shelter-640.webp 640w, /images/projects/selected-work/iron-mike-grey-under-shelter-900.webp 900w" sizes="(max-width: 620px) 45vw, (max-width: 960px) 22vw, 15vw" width="900" height="1600" loading="lazy" alt="Iron Mike under the workshop shelter before painting"><img src="/images/projects/selected-work/iron-mike-bronze-under-shelter-960.webp" srcset="/images/projects/selected-work/iron-mike-bronze-under-shelter-320.webp 320w, /images/projects/selected-work/iron-mike-bronze-under-shelter-640.webp 640w, /images/projects/selected-work/iron-mike-bronze-under-shelter-960.webp 960w" sizes="(max-width: 620px) 45vw, (max-width: 960px) 22vw, 15vw" width="960" height="1280" loading="lazy" alt="The same figure after the bronze paint finish"></div></div>
+            <h3 id="title-the-mosquito-bowl">The Mosquito Bowl <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+          </a>
+          <p class="category">Feature film</p>
+          <p>Our team at Trade Arts built the full-scale Iron Mike figure and plinth for the courtyard scene.</p>
         </article>
-
-        <article class="work-card">
-          <div class="project-heading">
-            <p class="work-type">Music · Campaign prop</p>
-            <h3><a href="https://www.tradearts.work/commercial-project/superfun-console/">Superfun Console</a></h3>
-          </div>
-          <figure class="work-card-image"><img src="/images/projects/selected-work/finished-console-workshop-1600.webp" srcset="/images/projects/selected-work/finished-console-workshop-640.webp 640w, /images/projects/selected-work/finished-console-workshop-1600.webp 1600w" sizes="(max-width: 720px) 92vw, (max-width: 1700px) 46vw, 780px" width="1600" height="1141" loading="lazy" alt="Blue Superfun Console and its two green controllers on the workshop bench"></figure>
-          <p class="work-note">A console for The Avalanches, made with Henry King Creative. Its custom controllers use joysticks salvaged from old Xbox controllers.</p>
-          <span class="arrow-link" aria-hidden="true">View at Trade Arts ↗</span>
+        <article class="project" data-group="Exhibitions">
+          <a href="/work/bunya-cone-replica/" aria-labelledby="title-bunya-cone-replica">
+            <div class="photo cones-photo"><img src="/images/projects/exhibitions/bunya-finish-whole-1500.webp" srcset="/images/projects/exhibitions/bunya-finish-whole-800.webp 800w, /images/projects/exhibitions/bunya-finish-whole-1200.webp 1200w, /images/projects/exhibitions/bunya-finish-whole-1500.webp 1500w" sizes="(max-width: 620px) 91vw, (max-width: 960px) 45vw, min(30vw, 475px)" width="1500" height="1000" loading="lazy" alt="Two green bunya cones side by side on the workshop bench"></div>
+            <h3 id="title-bunya-cone-replica">Bunya cone replica <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+          </a>
+          <p class="category">Museum display</p>
+          <p>We scanned a natural cone and reproduced its overlapping scales in print and paint for Xzibit.</p>
+        </article>
+        <article class="project" data-group="Screen">
+          <a href="/work/superfun-console/" aria-labelledby="title-superfun-console">
+            <div class="photo super-photo"><img src="/images/projects/selected-work/finished-console-workshop-1600.webp" srcset="/images/projects/selected-work/finished-console-workshop-640.webp 640w, /images/projects/selected-work/finished-console-workshop-1600.webp 1600w" sizes="(max-width: 620px) 91vw, (max-width: 960px) 45vw, min(30vw, 475px)" width="1600" height="1141" loading="lazy" alt="Blue Superfun console and two green controllers on the workbench"></div>
+            <h3 id="title-superfun-console">Superfun Console <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+          </a>
+          <p class="category">Music campaign</p>
+          <p>We built this console for The Avalanches with Henry King Creative, reusing joystick mechanisms from old Xbox controllers.</p>
+        </article>
+        <article class="project" data-group="Art">
+          <a href="/work/art-and-objects/" aria-labelledby="title-art-and-objects">
+            <div class="photo three-photo"><img src="/images/3-heads-1.jpg" width="1280" height="914" loading="lazy" alt="Three hanging black and white prints in the gallery window"></div>
+            <h3 id="title-art-and-objects">Art &amp; objects <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+          </a>
+          <p class="category">Personal practice</p>
+          <p>Three Heads, Chrome OSB and Post Animalism bring my photography and sculpture together.</p>
+        </article>
+        <article class="project" data-group="Screen">
+          <a href="https://www.tradearts.work/work/anaconda-1/" aria-labelledby="title-anaconda-1">
+            <div class="photo cart-photo"><img src="/images/projects/selected-work/anaconda-canopy-cart-960.webp" srcset="/images/projects/selected-work/anaconda-canopy-cart-640.webp 640w, /images/projects/selected-work/anaconda-canopy-cart-960.webp 960w" sizes="(max-width: 620px) 91vw, (max-width: 960px) 45vw, min(30vw, 475px)" width="960" height="720" loading="lazy" alt="The finished metal market cart with a curved canopy in the workshop"></div>
+            <h3 id="title-anaconda-1">Anaconda<span class="sr"> at Trade Arts</span> <svg class="arrow diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+          </a>
+          <p class="category">Feature film · Trade Arts ↗</p>
+          <p>Our workshop made two market carts and the glazed poster cases for the Sony backlot.</p>
+        </article>
+        <article class="project" data-group="Exhibitions">
+          <a href="/work/pterodactyl/" aria-labelledby="title-pterodactyl">
+            <div class="photo flight-photo"><img src="/images/projects/exhibitions/flight-1200.webp" srcset="/images/projects/exhibitions/flight-480.webp 480w, /images/projects/exhibitions/flight-800.webp 800w, /images/projects/exhibitions/flight-1200.webp 1200w" sizes="(max-width: 620px) 91vw, (max-width: 960px) 45vw, min(30vw, 475px)" width="1200" height="750" loading="lazy" alt="Painted pterodactyl banking towards the viewer, its wings spread against black"></div>
+            <h3 id="title-pterodactyl">Pterodactyl <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+          </a>
+          <p class="category">Exhibition sculpture</p>
+          <p>We sculpted a full-scale pterodactyl for overhead display, banking into a turn.</p>
+        </article>
+        <article class="project" data-group="Screen">
+          <a href="https://www.tradearts.work/work/spaceship/" aria-labelledby="title-spaceship">
+            <div class="photo panels-photo"><img src="/images/projects/spaceship/panels.webp" width="1369" height="1095" loading="lazy" alt="White faceplates, switches and grilles laid out during the spaceship set build"></div>
+            <h3 id="title-spaceship">Spaceship<span class="sr"> at Trade Arts</span> <svg class="arrow diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+          </a>
+          <p class="category">Commercial · Trade Arts ↗</p>
+          <p>Our team designed and built the spaceship interior for Palomina, down to the switches on the control panels.</p>
         </article>
       </div>
-
-      <div class="further-work"><h2>More work</h2></div>
-      <article class="practice-evidence">
-        <div><p class="work-type">Television commercial · 2024</p><h3>Flybuys robot</h3></div>
-        <p>A working character prop. I coordinated the build, from its 3D proportions to lighting and final assembly.</p>
-        <a class="arrow-link" href="/work/flybuys-robot/">View the robot →</a>
-      </article>
-
-      <article class="community-evidence reveal" aria-labelledby="four-floods-title">
-        <div>
-          <p class="work-type">Community exhibition · 2023</p>
-          <h3 id="four-floods-title">Four Floods and a Fire</h3>
-        </div>
-        <p class="community-evidence-summary">
-          Conceived and curated a group exhibition of local artists in a post-flood
-          Mullumbimby house, developed with participating artists in response to the
-          community’s flood recovery.
-        </p>
-        <dl>
-          <div><dt>Role</dt><dd>Concept, curation and artist coordination</dd></div>
-          <div><dt>Delivery</dt><dd>Spatial presentation and installation</dd></div>
-          <div><dt>Outcome</dt><dd>Completed community-contextual group exhibition</dd></div>
-        </dl>
-      </article>
-
-      <article class="practice-evidence reveal">
-        <div>
-          <p class="work-type">Personal practice · 2014–2019</p>
-          <h3>Art &amp; objects</h3>
-        </div>
-        <p>Material studies and image-based work exploring the uneasy line between the natural and manufactured.</p>
-        <a class="arrow-link" href="/work/art-and-objects/">View personal work ↗</a>
-      </article>
     </section>
 
-    <section class="section profile-section" id="profile">
-      <div class="profile-layout">
-        <div class="profile-title reveal">
-          <p class="eyebrow">Profile</p>
-          <h2>From the studio to the workshop.</h2>
-        </div>
-        <div class="profile-copy reveal">
-          <p class="profile-lead">
-            My background crosses visual arts, photography, film and television,
-            spatial design and specialist fabrication.
-          </p>
-          <p>
-            Since founding Trade Arts in 2024, I have led projects from briefing and
-            design development through estimating, procurement, production and handover.
-            I stay involved when the drawings leave the studio and the build moves to the workshop.
-          </p>
-          <p>
-            I coordinate the people a project actually needs — artists, designers, CAD
-            specialists, engineers, suppliers and installers — and stay accountable for
-            the result that arrives on site.
-          </p>
-          <figure class="portrait-image">
-            <img src="/images/studio/bryce-portrait-looking-away.jpg" width="1024" height="1535" loading="lazy"
-                 alt="Black-and-white portrait of Bryce Noakes looking away in the Trade Arts workshop">
-            <figcaption>Bryce Noakes · Founder and design-to-fabrication lead, Trade Arts</figcaption>
-          </figure>
-        </div>
+    <section id="profile" class="block bio">
+      <figure><img src="/images/studio/bryce-portrait-looking-away.jpg" width="1024" height="1535" loading="lazy" alt="Bryce Noakes in the Trade Arts workshop"></figure>
+      <div>
+        <h2>Profile</h2>
+        <p class="lead">I came to fabrication through photography, scenic carpentry and film art departments.</p>
+        <p>I founded <a class="inline" href="https://www.tradearts.work/">Trade Arts</a> in 2024. I’m based in the Northern Rivers of New South Wales, where I run our workshop in Mullumbimby.</p>
+        <p>My part in a project often starts with an artist’s drawing or a production brief. I work out how we’ll make it, what it will cost and who we need on the team. I stay with the build through to handover.</p>
+        <p id="four-floods-title">In 2023 I curated <a class="inline" href="/work/art-and-objects/#four-floods-title">Four Floods and a Fire</a>, a group exhibition in a flood-affected house in Mullumbimby. I worked with local artists to plan and install the show.</p>
       </div>
-
-      <div class="capability-grid reveal">
-        <article>
-          <span>01</span>
-          <h3>Project leadership</h3>
-          <p>Scope, budgets, schedules, stakeholders, procurement, risk and handover.</p>
-        </article>
-        <article>
-          <span>02</span>
-          <h3>Design judgement</h3>
-          <p>Concept development, visual storytelling, materials, spatial thinking and finish.</p>
-        </article>
-        <article>
-          <span>03</span>
-          <h3>Physical delivery</h3>
-          <p>Fabrication planning, suppliers, workshop production, installation and quality.</p>
-        </article>
-      </div>
-
-    <figure class="profile-workshop">
-      <img src="/images/studio/workshop-active.jpg"
-           srcset="/images/studio/workshop-active-1400.jpg 1400w, /images/studio/workshop-active.jpg 2738w"
-           sizes="(max-width: 720px) 100vw, min(100vw, 106rem)"
-           loading="lazy" width="2738" height="1825"
-           alt="Workshop production in motion at Trade Arts, with 3D printers, tools and fabrication benches">
-      <figcaption>
-        <span>Workshop in motion · Mullumbimby, NSW</span>
-        <span>Design · Fabrication · Delivery</span>
-      </figcaption>
+    </section>
+    <figure class="studio"><img src="/images/studio/workshop-active.jpg" srcset="/images/studio/workshop-active-1400.jpg 1400w, /images/studio/workshop-active.jpg 2738w" sizes="(max-width: 1540px) 92vw, 1400px" width="2738" height="1825" loading="lazy" alt="A busy day at the Trade Arts workshop in Mullumbimby">
+      <figcaption>Trade Arts workshop, Mullumbimby</figcaption>
     </figure>
-    </section>
 
-    <section class="section experience-section" id="experience">
-      <div class="experience-heading reveal">
-        <div>
-          <p class="eyebrow">Experience</p>
-          <h2>From film crews to leading a workshop.</h2>
-        </div>
-        <div class="experience-links">
-          <a class="button button-dark" href="/cv/">CV &amp; work packs</a>
-          <a class="quiet-link" href="https://au.linkedin.com/in/bryce-noakes-381408269" target="_blank" rel="noopener">Full experience on LinkedIn ↗</a>
-        </div>
+    <section id="experience" class="block split">
+      <div>
+        <h2>Experience</h2>
+        <a class="action" href="/cv/">CV &amp; portfolio <svg class="arrow right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
-
-      <div class="timeline reveal">
-        <article>
-          <p>2024 — present</p>
-          <div>
-            <h3>Founder &amp; Design-to-Fabrication Lead</h3>
-            <span>Trade Arts · Northern NSW</span>
-            <p class="timeline-detail">I take the brief, cost the build and bring together the people to deliver it. For reVITALise, that meant working with an artist and council; for Flybuys, it meant getting a working character prop ready for camera.</p>
-          </div>
-        </article>
-        <article>
-          <p>2021 — 2023</p>
-          <div>
-            <h3>Design, set decoration &amp; production</h3>
-            <span>Australian and international film &amp; television</span>
-            <p class="timeline-detail">I worked as a draftsperson, set designer, prop maker and on-set dresser. Credits include <cite>Land of Bad</cite>, <cite>A Perfect Pairing</cite> and <cite>Wolf Like Me</cite>.</p>
-          </div>
-        </article>
-        <article>
-          <p>2015 — 2020</p>
-          <div>
-            <h3>Studio, scenic &amp; photography practice</h3>
-            <span>New York and Australia</span>
-            <p class="timeline-detail">Studio management and scenic carpentry with teams including Ready Set Inc and Slate Studios. My photography clients included NITV and VICE Australia.</p>
-          </div>
-        </article>
-        <article>
-          <p>Education</p>
-          <div><h3>Bachelor of Design</h3><span>Photography &amp; Situated Media · UTS</span></div>
-        </article>
-      </div>
-
-      <div class="detail-strip reveal">
-        <figure>
-          <img src="/images/studio/detail-measure.jpg" width="1024" height="1280" loading="lazy"
-               alt="Digital vernier callipers measuring a component in the workshop">
-          <figcaption><span>01</span> Measure</figcaption>
-        </figure>
-        <figure>
-          <img src="/images/studio/detail-fixings.jpg" width="1024" height="1280" loading="lazy"
-               alt="Bolts, washers and fasteners laid out on a black surface">
-          <figcaption><span>02</span> Specify</figcaption>
-        </figure>
-        <figure>
-          <img src="/images/studio/detail-finish.jpg" width="1024" height="1280" loading="lazy"
-               alt="Thread, bobbins and snips laid out on a workbench">
-          <figcaption><span>03</span> Finish</figcaption>
-        </figure>
+      <div class="history">
+        <article><p>2024 – present</p><h3>Founder &amp; Design-to-Fabrication Lead</h3>
+          <p>Trade Arts, Mullumbimby. I lead design development, estimating, procurement and workshop production for artists, exhibition teams and film crews.</p></article>
+        <article><p>2021 – 2023</p><h3>Film &amp; television</h3>
+          <p>I worked as a draftsperson, set designer, prop maker and on-set dresser. Credits include <cite>Land of Bad</cite>, <cite>A Perfect Pairing</cite> and <cite>Wolf Like Me</cite>.</p></article>
+        <article><p>2015 – 2020</p><h3>Studio management, scenic carpentry &amp; photography</h3>
+          <p>I worked with Ready Set Inc and Slate Studios in New York and Australia. My photography clients included NITV and VICE Australia.</p></article>
+        <article><p>Education</p><h3>Bachelor of Design</h3><p>Photography &amp; Situated Media, University of Technology Sydney.</p></article>
       </div>
     </section>
-
-    <section class="contact-section" id="contact">
-      <div class="contact-inner reveal">
-        <div class="contact-lead">
-          <p class="eyebrow">Contact</p>
-          <h2>Get in touch.</h2>
-          <p class="contact-note">For a role, a collaboration or a look at my screen portfolio, you can reach me directly. I’m based in Northern NSW.</p>
-        </div>
-        <div class="contact-links">
-          <a id="email-link" href="mailto:brycerossjames@gmail.com">Email Bryce ↗</a>
-          <a href="https://au.linkedin.com/in/bryce-noakes-381408269" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://www.tradearts.work" target="_blank" rel="noopener">Trade Arts ↗</a>
-        </div>
+    <section class="block split contact" id="contact">
+      <h2>Contact<span class="period"></span></h2>
+      <div>
+        <a class="address" id="email-link" href="mailto:brycerossjames@gmail.com">brycerossjames@gmail.com <svg class="arrow diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p>You can also <a class="inline" href="/cv/#screen-pack">request my screen portfolio</a>.</p>
+        <div class="social"><a href="https://au.linkedin.com/in/bryce-noakes-381408269">LinkedIn <svg class="arrow diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://www.tradearts.work/">Trade Arts <svg class="arrow diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <p>© <span id="year">2026</span> Bryce Noakes</p>
-    <p>Creative project leadership · Design · Delivery</p>
-    <a href="#top">Back to top ↑</a>
+  <footer class="wrap foot">
+    <span>© <span id="year">2026</span> Bryce Noakes</span>
+    <a href="#top">Back to top <svg class="arrow up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </footer>
 </body>
 </html>
