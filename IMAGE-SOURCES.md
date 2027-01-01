@@ -16,6 +16,10 @@ The original window installation and both views of Post Animalism and
 Chrome OSB remain in the gallery. The new responsive files in
 `images/artwork/` preserve the full frames.
 
+Smaller copies in `images/responsive/` use the existing gallery, project and
+workshop photographs at their original aspect ratios. The original files
+remain available to the image viewer and high-resolution displays.
+
 ## 15 December 2026 selection
 
 The new WebPs are unaltered exports from the Trade Arts website repository.

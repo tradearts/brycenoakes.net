@@ -24,6 +24,7 @@ img{display:block;max-width:100%;width:100%;height:auto;border-radius:var(--curv
 .wrap{width:min(calc(100% - 2 * var(--edge)),106rem);margin:auto}
 .arrow{flex:none;display:inline-block;vertical-align:-.15em;width:1.1em;height:1.1em}
 .left{transform:rotate(180deg)}.diagonal{transform:rotate(-45deg)}.down{transform:rotate(90deg)}.up{transform:rotate(-90deg)}
+.inline[href="https://www.tradearts.work/"]{white-space:nowrap}
 .inline,.copy a:not(.arrow-link){text-decoration:underline;text-underline-offset:.16em;text-decoration-color:#aaa}
 .masthead{background:white;position:sticky;top:0;z-index:10}
 .bar,.bar nav,.quick,.row,.filters,.caption,.foot,.social,.base,.art-intro,.next{display:flex;align-items:center}
@@ -42,7 +43,7 @@ img{display:block;max-width:100%;width:100%;height:auto;border-radius:var(--curv
 .quick{margin-bottom:-.7rem}
 .block{padding-top:var(--space)}
 #art,#work,#profile,#services,#contact{scroll-margin-top:calc(-1 * var(--space) + 1rem)}
-.row{gap:1rem;margin-bottom:clamp(1rem,1.8vw,2rem)}
+.row{gap:1rem;flex-wrap:wrap;margin-bottom:clamp(1rem,1.8vw,2rem)}
 .row h2{font-size:1em}
 .row a{font-weight:465;color:var(--muted)}
 .grid,.split,.bio,.career-evidence,.career-private{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2.8rem,5.6vw,6rem) var(--gap)}
@@ -62,7 +63,7 @@ img{display:block;max-width:100%;width:100%;height:auto;border-radius:var(--curv
 .go{vertical-align:-.16em;width:1.09em;height:1.09em;margin-left:.06em}
 .caption>span,.filters button{color:var(--muted);font-weight:440}
 .caption>span{text-align:right}
-.credit{font-size:.92em;color:var(--muted);margin-top:.7em;max-width:50ch;line-height:1.52}
+.credit{text-wrap:pretty;font-size:.92em;color:var(--muted);margin-top:.7em;max-width:50ch;line-height:1.52}
 .filters{gap:clamp(1rem,2vw,2rem)}
 .filters button[aria-pressed=true]{color:var(--ink);font-weight:570}
 #more{margin-top:2rem;text-decoration:underline;text-underline-offset:.3em}
@@ -71,7 +72,14 @@ img{display:block;max-width:100%;width:100%;height:auto;border-radius:var(--curv
 .services article+article,.history article+article,.career-evidence article+article{margin-top:2rem}
 .services p,.history p,.career-main article p:last-of-type{color:var(--muted)}
 .services article p{margin-top:.4rem}
-.services a{display:inline-block}
+.services{container-type:inline-size}
+.services a{display:flex;align-items:baseline;flex-wrap:wrap;gap:.24rem 1rem;justify-content:space-between;padding-block:.25rem}
+.services a span{color:var(--muted);font-weight:450;white-space:nowrap;font-size:.94em}
+.services a:hover span,.services a:focus-visible span{color:var(--ink)}
+.services .arrow{margin-left:.14em}
+@container (max-width:21.8rem){
+  .services a{flex-direction:column;gap:.12rem}
+}
 .bio{align-items:start}
 .bio figure{width:min(66%,22rem)}
 .studio{margin-top:var(--gap)}
@@ -151,7 +159,8 @@ dialog p{text-align:center;font-size:.95em;max-width:70ch;margin:0 auto}
 }
 @media(prefers-reduced-motion:no-preference){
   a,button{transition:color .18s}
-  .go{transition:transform .22s}
+  .services .arrow,.go{transition:transform .22s}
+  .services a:is(:hover,:focus-visible) .arrow{transform:translate(2px,-2px) rotate(-45deg)}
   .grid a:is(:hover,:focus-visible) .go{transform:translate(2px,-2px)}
   .cover img{transition:transform .55s cubic-bezier(.2,.7,.2,1)}
   .cover:hover img{transform:scale(1.018)}
@@ -168,6 +177,7 @@ dialog p{text-align:center;font-size:.95em;max-width:70ch;margin:0 auto}
 @media(max-width:740px){
   .bar{flex-wrap:wrap;min-height:56px}
   .bar nav{width:100%;flex-wrap:wrap;gap:.1rem 1.25rem}
+  .bar:has(.menu[aria-expanded=true]) nav a{width:100%}
   .bar:has(.menu:not([hidden])) nav{display:grid;gap:0;padding-bottom:1rem}
   .masthead:has(.menu[hidden]){position:static}
   .masthead{max-height:85svh;overflow:auto}
@@ -189,7 +199,7 @@ dialog p{text-align:center;font-size:.95em;max-width:70ch;margin:0 auto}
   .grid,.split,.bio,.career-evidence,.career-private,.show-views{grid-template-columns:minmax(0,1fr);row-gap:2rem}
   .grid{row-gap:2.7rem}
   .row{align-items:baseline;flex-wrap:wrap;gap:0}
-  .filters{width:100%;gap:1.15rem;font-size:.92rem}
+  .filters{width:100%;gap:clamp(.45rem,3.7vw,1.5rem);font-size:.9rem;flex-wrap:wrap}
   .row a,.foot{font-size:.88rem}
   .caption{display:flex;gap:.8rem;margin-top:.8rem}
   .caption>span{text-align:right}
@@ -206,7 +216,7 @@ dialog p{text-align:center;font-size:.95em;max-width:70ch;margin:0 auto}
 }
 @media(max-width:375px){
   .quick{display:grid;grid-template-columns:auto auto;justify-content:space-between}
-  .filters{gap:.82rem;font-size:.86rem;flex-wrap:wrap}
+  .filters{gap:clamp(.45rem,3vw,.7rem);font-size:.84rem}
   .caption{display:block}
   .caption>span{text-align:left}
 }
