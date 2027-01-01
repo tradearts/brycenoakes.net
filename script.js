@@ -1,27 +1,3 @@
-const menu = document.querySelector('.menu');
-const nav = document.querySelector('#navigation');
-const mobile = matchMedia('(max-width: 740px)');
-function setMenu(open) {
-  menu.hidden = !mobile.matches;
-  menu.textContent = open ? 'Close' : 'Menu';
-  menu.setAttribute('aria-expanded', String(open));
-  nav.hidden = mobile.matches && !open;
-}
-setMenu(false);
-mobile.addEventListener('change', () => setMenu(false));
-menu.addEventListener('click', () => setMenu(nav.hidden));
-document.addEventListener('click', event => {
-  if (!menu.contains(event.target) && mobile.matches && !nav.hidden) setMenu(false);
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && mobile.matches && !nav.hidden) {
-    setMenu(false);
-    menu.focus();
-  }
-});
-document.querySelector('.bar').addEventListener('focusout', event => {
-  if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setMenu(false);
-});
 document.querySelector('#year').textContent = new Date().getFullYear();
 const historyPanel = document.querySelector('#experience');
 function revealExperience() {
@@ -34,40 +10,17 @@ const filters = document.querySelector('.filters');
 if (filters) {
   const cards = [...document.querySelectorAll('.project')];
   const buttons = [...filters.querySelectorAll('button')];
-  const more = document.querySelector('#more');
-  const featuredCount = 4;
   const saved = history.state?.group;
-  let group = buttons.some(b => b.dataset.filter === saved) ? saved : 'Featured';
-  function apply() {
-    const expanded = group === 'All';
-    buttons.forEach(b => b.setAttribute('aria-pressed',String(b.dataset.filter === group)));
-    cards.forEach((card,i) => {
-      card.hidden = group === 'Featured' ? i >= featuredCount : !expanded && group !== card.dataset.group;
-    });
-    const n = cards.filter(card => !card.hidden).length;
-    document.querySelector('#result').textContent = n + (n === 1 ? ' project' : ' projects') + ' shown';
-    more.hidden = !['Featured','All'].includes(group) || cards.length <= featuredCount;
-    more.setAttribute('aria-expanded',String(expanded));
-    more.textContent = expanded ? 'Show fewer projects' : 'View all ' + cards.length + ' projects';
-    if (location.protocol !== 'file:') history.replaceState({...history.state,group}, '');
+  function filterProjects(group) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === group)));
+    cards.forEach(card => { card.hidden = group !== 'All' && card.dataset.group !== group; });
+    const count = cards.filter(card => !card.hidden).length;
+    document.querySelector('#result').textContent = count + (count === 1 ? ' project' : ' projects') + ' shown';
+    if (location.protocol !== 'file:') history.replaceState({...history.state, group}, '');
   }
+  buttons.forEach(button => button.addEventListener('click', () => filterProjects(button.dataset.filter)));
+  filterProjects(buttons.some(button => button.dataset.filter === saved) ? saved : 'All');
   filters.hidden = false;
-  buttons.forEach(b => b.addEventListener('click', () => {
-    group = b.dataset.filter;
-    apply();
-  }));
-  more.addEventListener('click', () => {
-    group = group === 'All' ? 'Featured' : 'All';
-    apply();
-    if (group === 'All') {
-      cards[featuredCount].querySelector('a').focus({preventScroll:true});
-      cards[featuredCount].scrollIntoView({block:'start'});
-    } else {
-      document.querySelector('#work').scrollIntoView();
-      buttons[0].focus({preventScroll:true});
-    }
-  });
-  apply();
 }
 
 const stills = [...document.querySelectorAll('.still')];
