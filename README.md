@@ -10,11 +10,11 @@ Run `python3 -m http.server 8088 --bind 127.0.0.1` from this directory and open
 
 ## Content
 
-- `index.html` contains the five-image cover selection, nine project cards, profile, experience and contact details. Seven stories are local. Anaconda and Spaceship point to Trade Arts.
-- `work/*/index.html` contains the case studies. Keep the legacy studio-practice redirect, sitemap and links between stories in sync.
+- `index.html` contains a photographic triptych, selected artwork, eight projects, design and manufacturing services, profile, experience and contact details. Six projects have local stories. Anaconda and Spaceship point to Trade Arts.
+- `work/*/index.html` contains the artwork gallery and case studies. Keep the legacy studio-practice redirect, sitemap and links between stories in sync.
 - `cv/index.html` links to the printable `cv.html` and the public one-page `bryce-noakes-cv.pdf`. Requests for the separate screen portfolio go to Bryce by email.
 - `styles.css` serves every portfolio page. The printable CV uses its own inline styles. The previous `career.css` is retained for cached pages.
-- `script.js` handles the mobile menu, manual gallery, project filters and photo enlargement. The first feature, navigation, project cards, photographs and direct links work without scripts.
+- `script.js` handles the mobile menu, project filters and full-screen photo viewer with arrow keys and touch gestures. The cover, navigation, project cards, photographs and direct links work without scripts.
 - `fonts/` contains the Latin variable Inter webfont (Fontsource) and SIL Open Font License. See [image sources](IMAGE-SOURCES.md) for photographs and credits.
 
 ## Checks

@@ -4,6 +4,18 @@ The site serves photographs, design studies and an existing Flybuys campaign
 still locally. No new film footage, production stills or private portfolio files
 are included in the 15 December selection.
 
+## 1 January 2027 selection
+
+The artwork gallery includes five black-and-white studies and an installation
+view of Bryce’s photographic triptych. Two more installation views document
+Four Floods and a Fire, a group exhibition curated by Bryce. Individual works
+in those wider views belong to the exhibiting artists.
+
+Three additional views of Three Heads come from the existing image archive.
+The original window installation and both views of Post Animalism and
+Chrome OSB remain in the gallery. The new responsive files in
+`images/artwork/` preserve the full frames.
+
 ## 15 December 2026 selection
 
 The new WebPs are unaltered exports from the Trade Arts website repository.
@@ -97,6 +109,9 @@ Public attribution:
     concrete wall matches `post-animalism-1.jpg` on the same page
 
 ## Social preview
+
+The homepage and CV use the existing Three Heads installation photograph.
+The previous graphic remains in the archive.
 
 `images/og-bryce-noakes.jpg` is a composite made from the final local reVITALise,
 workshop and Chrome OSB website assets.

@@ -1,3 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <circle cx="32" cy="32" r="24" fill="#ed5a2a"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#141414" rx="11"/><path fill="white" fill-rule="evenodd" d="M7 16h12q11 0 11 8 0 5-4 7 5 2 5 8 0 9-11 9H7zm6 6v7h6q5 0 5-4 0-3-5-3zm0 12v8h7q5 0 5-4t-5-4zM34 16h6l12 20V16h6v32h-6L40 28v20h-6z"/></svg>
